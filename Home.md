@@ -34,9 +34,9 @@ Il faut maintenant attendre que le torrent soit à 100% avant de pouvoir install
 7. Sélectionner l'option `I have the File Installation Key for my licence:`,entrer la clé suivante : `09806-07443-53955-64350-21751-41297` et appuyer sur _Next_
 8. Appuyer sur _Next_ (sauf si vous souhaitez changer le répertoire d'installation)
 9. Vous pouvez maintenant choisir quels modules installer. Si vous avez beaucoup d'espace libre, il convient de tout installer. Sinon, à vous de choisir. Appuyer sur _Next_ et laisser l'installation se dérouler.
-10. Une fois l'installation terminée, copier le fichier `license_standalone.lic` depuis le dossier `Crack_crackzsoft.com` 11. Naviguer ensuite jusqu'au dossier où MATLAB s'est installé. Par défaut, c'est `C:\Program Files\MATLAB\R2018a`
-12. Coller dans le dossier `licences` du répertoire de MATLAB le fichier `license_standalone.lic` (Si le dossier `licences` n'est pas présent, vous pouvez le créer vous-même)
-13. Dans le dossier `Crack_crackzsoft.com`, ouvrir le dossier `R2018a` puis `bin` puis `win64` et copier le fichier `netapi32.dll`
-14. Naviguer jusqu'au dossier `C:\Program Files\MATLAB\R2018a\bin\win64` et y coller le fichier `netapi32.dll`
-15. Enfin, remonter d'un dossier (`C:\Program Files\MATLAB\R2018a\bin`) et faire clique droit sur le fichier `matlab.exe` et sélectionner _Créer un raccourci_. Accepter quand on vous demande si vous souhaiter le placer sur le bureau. Ca vous évitera de devoir revenir dans ce dossier à chaque fois que vous souhaitez lancer MATLAB.
-16. Lancez MATLAB et vérifier que le logiciel  fonctionne. Vous pouvez maintenant remettre votre connexion internet, supprimer le logiciel qBittorrent s'il ne vous est plus d'aucune utilité, supprimer le dossier `MathWorks MATLAB R2018a + Crack - CrackzSoft`.
+10. Une fois l'installation terminée, copier le fichier `license_standalone.lic` depuis le dossier `Crack_crackzsoft.com`. Naviguer ensuite jusqu'au dossier où MATLAB s'est installé. Par défaut, c'est `C:\Program Files\MATLAB\R2018a`
+11. Coller dans le dossier `licences` du répertoire de MATLAB le fichier `license_standalone.lic` (Si le dossier `licences` n'est pas présent, vous pouvez le créer vous-même)
+12. Dans le dossier `Crack_crackzsoft.com`, ouvrir le dossier `R2018a` puis `bin` puis `win64` et copier le fichier `netapi32.dll`
+13. Naviguer jusqu'au dossier `C:\Program Files\MATLAB\R2018a\bin\win64` et y coller le fichier `netapi32.dll`
+14. Enfin, remonter d'un dossier (`C:\Program Files\MATLAB\R2018a\bin`) et faire clique droit sur le fichier `matlab.exe` et sélectionner _Créer un raccourci_. Accepter quand on vous demande si vous souhaiter le placer sur le bureau. Ca vous évitera de devoir revenir dans ce dossier à chaque fois que vous souhaitez lancer MATLAB.
+15. Lancez MATLAB et vérifier que le logiciel  fonctionne. Vous pouvez maintenant remettre votre connexion internet, supprimer le logiciel qBittorrent s'il ne vous est plus d'aucune utilité, supprimer le dossier `MathWorks MATLAB R2018a + Crack - CrackzSoft`.
