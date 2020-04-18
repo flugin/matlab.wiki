@@ -1,4 +1,4 @@
-# Installer et cracker MATLAB R2018a
+# Installer gratuitement MATLAB R2018a
 Installation de la version Windows 64 bits
 
 Version recommandée pour la MEA, bien que différente de celle installée sur les ordis du bâtiment (qui est la R2015b, introuvable sur internet..).
